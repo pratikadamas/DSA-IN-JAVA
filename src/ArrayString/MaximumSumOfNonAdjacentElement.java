@@ -1,5 +1,4 @@
 package ArrayString;
-
 public class MaximumSumOfNonAdjacentElement {
 
     public static int maxSum(int[] arr) {
@@ -16,6 +15,7 @@ public class MaximumSumOfNonAdjacentElement {
             prev1 = curr;
         }
         return prev1;
+
     }
 
     public static void main(String[] args) {

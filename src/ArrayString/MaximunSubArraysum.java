@@ -2,7 +2,7 @@ package ArrayString;
 //Total number of sub arrays for an array of size n = n(n+1)/2
 class MaximumSubArraySum {
     public static void main(String[] args) {
-        int MAX=-9999;
+        int MAX=Integer.MIN_VALUE;
         int arr[] = {1, 2, -3, 4, -5, 6};
 
         // Outer loop for starting index

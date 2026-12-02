@@ -1,5 +1,4 @@
 package ArrayString;
-
 import java.util.HashSet;
 
 public class LongestConsecutiveSequence {

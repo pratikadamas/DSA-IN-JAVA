@@ -1,5 +1,4 @@
 package SlidingWindow;
-
 public class Sumofsunarraysize_k {
 
     static void sum(int a[], int k) {
