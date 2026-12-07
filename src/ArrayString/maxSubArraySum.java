@@ -4,7 +4,7 @@ public class maxSubArraySum {
 
     public static  int maxSubarraySum(int[] nums) {
         int max = Integer.MIN_VALUE;
-        int currentsum=nums[0];
+        int currentsum=0;
 
         for(int i=0;i<nums.length;i++){
             currentsum=Math.max(currentsum+nums[i],nums[i]);
