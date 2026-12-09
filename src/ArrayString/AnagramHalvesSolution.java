@@ -1,27 +1,35 @@
 package ArrayString;
-import java.util.Arrays;
+import java.util.*;
 
 public class AnagramHalvesSolution {
-    public static int minChanges(String s) {
+    public static  int minChanges(String s) {
 
         int n = s.length();
         int mid = n / 2;
 
-        char[] a = s.substring(0, mid).toCharArray();
-        char[] b = s.substring(mid).toCharArray();
+        HashMap<Character, Integer> map = new HashMap<>();
 
-        Arrays.sort(a);
-        Arrays.sort(b);
-
-        int count = 0;
-
+        // Count first half
         for (int i = 0; i < mid; i++) {
-            if (a[i] != b[i]) {
-                count++;
+            char ch = s.charAt(i);
+            map.put(ch, map.getOrDefault(ch, 0) + 1);
+        }
+
+        // Subtract second half
+        for (int i = mid; i < n; i++) {
+            char ch = s.charAt(i);
+            map.put(ch, map.getOrDefault(ch, 0) - 1);
+        }
+
+        int changes = 0;
+
+        for (int count : map.values()) {
+            if (count > 0) {
+                changes += count;
             }
         }
 
-        return count;
+        return changes;
     }
 
     public static void main(String[] args) {
